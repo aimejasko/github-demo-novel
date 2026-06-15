@@ -7,7 +7,6 @@ next-door neighbor, the mysterious Jay Gatsby. As Daisy Buchanan’s cousin, he 
 rekindling of the romance between her and Gatsby. The Great Gatsby is told entirely through Nick’s 
 eyes; his thoughts and perceptions shape and color the story.
 
-
 Jay Gatsby
 The title character and protagonist of the novel, Gatsby is a fabulously wealthy young man living 
 in a Gothic mansion in West Egg. He is famous for the lavish parties he throws every Saturday night, 
@@ -19,7 +18,6 @@ criminal activity, as he was willing to do anything to gain the social position 
 to win Daisy. Nick views Gatsby as a deeply flawed man, dishonest and vulgar, whose extraordinary 
 optimism and power to transform his dreams into reality make him “great” nonetheless.
 
-
 Daisy Buchanan
 Nick’s cousin, and the woman Gatsby loves. As a young woman in Louisville before the war, Daisy was 
 courted by a number of officers, including Gatsby. She fell in love with Gatsby and promised to wait 
@@ -29,7 +27,6 @@ socialite, Daisy lives with Tom across from Gatsby in the fashionable East Egg d
 She is sardonic and somewhat cynical, and behaves superficially to mask her pain at her husband’s 
 constant infidelity.
 
-
 Tom Buchanan
 Daisy’s immensely wealthy husband, once a member of Nick’s social club at Yale. Powerfully built and 
 hailing from a socially solid old family, Tom is an arrogant, hypocritical bully. His social attitudes
@@ -38,19 +35,16 @@ he demands from those around him. He has no moral qualms about his own extramari
 Myrtle, but when he begins to suspect Daisy and Gatsby of having an affair, he becomes outraged 
 and forces a confrontation.
 
-
 Jordan Baker
 Daisy’s friend, a woman with whom Nick becomes romantically involved during the course of the novel. 
 A competitive golfer, Jordan represents one of the “new women” of the 1920s—cynical, 
 boyish, and self-centered. Jordan is beautiful, but also dishonest: she cheated in order to win 
 her first golf tournament and continually bends the truth.
 
-
 Myrtle Wilson
 Tom’s lover, whose lifeless husband George owns a run-down garage in the valley of ashes. Myrtle 
 herself possesses a fierce vitality and desperately looks for a way to improve her situation. 
 Unfortunately for her, she chooses Tom, who treats her as a mere object of his desire.
-
 
 George Wilson
 Myrtle’s husband, the lifeless, exhausted owner of a run-down auto shop at the edge of the valley of 
@@ -58,23 +52,19 @@ ashes. George loves and idealizes Myrtle, and is devastated by her affair with T
 with grief when Myrtle is killed. George is comparable to Gatsby in that both are dreamers and both 
 are ruined by their unrequited love for women who love Tom.
 
-
 Owl Eyes
 The eccentric, bespectacled drunk whom Nick meets at the first party he attends at Gatsby’s mansion. 
 Nick finds Owl Eyes looking through Gatsby’s library, astonished that the books are real.
-
 
 Klipspringer
 The shallow freeloader who seems almost to live at Gatsby’s mansion, taking advantage of his host’s 
 money. As soon as Gatsby dies, Klipspringer disappears—he does not attend the funeral, but he does 
 call Nick about a pair of tennis shoes that he left at Gatsby’s mansion.
 
-
 Meyer Wolfsheim
 Gatsby’s friend, a prominent figure in organized crime. Before the events of the novel take place, 
 Wolfsheim helped Gatsby to make his fortune bootlegging illegal liquor. His continued acquaintance 
 with Gatsby suggests that Gatsby is still involved in illegal business.
-
 
 Dan Cody
 The middle-aged millionaire who introduces Jay Gatsby to the lifestyles of the super-wealthy when he 
@@ -82,12 +72,10 @@ offers Gatsby a job as his first mate and personal caretaker aboard his yacht. A
 alcoholic, Cody struck it rich in the gold rush but didn’t have the intelligence or discipline to 
 responsibly care for his new wealth, often allowing himself to be swindled by women.
 
-
 Henry Gatz
 The real father of Jay Gatsby. Henry is a soft-spoken, working-class farmer from North Dakota. 
 Although Gatsby has distanced himself from his biological family in his quest to create the illusion 
 of old money, Henry is proud of his son’s success, not realizing that it derives from shady origins.  
-
 
 Catherine
 Myrtle Wilson’s sister, who keeps the truth of Myrtle’s affair with Tom a secret even after Myrtle’s 
@@ -103,7 +91,6 @@ Mr. McKee
 A friend of Myrtle Wilson’s, who is attempting to make a living as a photographer in Long Island. 
 Although he is a pleasant and unobtrusive man overall, his attempts to self-promote to Tom, and the 
 missed spot of shaving cream on his face, are distressing to Nick.
-
 
 Mrs. McKee
 A loud and unrefined friend of Myrtle Wilson’s, and the wife of Mr. McKee. She attempts to ingratiate 
